@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Iva Gregov | Psihoterapija Zagreb</title>
+<meta name="description" content="Psihoterapija Zagreb i online. Anksioznost, depresivnost, odnosi i rad s mladima.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body {margin:0;font-family:'Inter',sans-serif;background:#f6f1eb;color:#2f2a27;}
+.wrapper {max-width:1100px;margin:auto;padding:0 20px;}
+h1,h2 {font-family:'Playfair Display',serif;}
+h2 {font-size:30px;margin-bottom:25px;}
+.section {margin:90px 0;}
+
+/* HEADER */
+.topbar {display:flex;justify-content:space-between;align-items:center;padding:20px 0;}
+.logo strong {font-size:22px;}
+.logo span {font-size:14px;color:#7a6a5f;}
+.contact a {margin-left:20px;text-decoration:none;color:#8a6f5c;font-weight:500;display:inline-flex;align-items:center;gap:6px;}
+.contact svg {width:16px;height:16px;fill:#bfa58a;}
+
+/* NAV */
+.navbar {display:flex;justify-content:center;gap:40px;padding:15px 0;border-top:1px solid #e5d7c9;border-bottom:1px solid #e5d7c9;background:#fff;}
+.navbar a {text-decoration:none;color:#8a6f5c;font-weight:500;}
+
+/* HERO */
+.hero {position:relative;height:90vh;background:url('hero.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;color:white;}
+.hero::before {content:"";position:absolute;inset:0;background:rgba(0,0,0,0.12);}
+.hero-content {position:relative;z-index:2;max-width:700px;}
+.hero h1 {font-size:56px;margin-bottom:15px;}
+.hero p {font-size:22px;margin-bottom:30px;}
+.hero button {background:#bfa58a;color:white;border:none;padding:18px 36px;border-radius:12px;font-size:18px;cursor:pointer;}
+
+/* O MENI */
+.about-wrapper {max-width:900px;margin:auto;}
+.about-box {background:#f3ede7;padding:40px;border-radius:16px;}
+.about-box img {width:200px;float:left;margin:0 25px 15px 0;border-radius:12px;}
+.about-text p {margin-bottom:15px;line-height:1.7;}
+.about-text a {color:#8a6f5c;text-decoration:none;}
+.about-text a:hover {text-decoration:underline;}
+
+/* CTA */
+.cta {
+    margin:100px 0;
+    padding:120px 20px;
+    text-align:center;
+    color:#2f2a27;
+    background:
+        linear-gradient(rgba(246,241,235,0.55), rgba(246,241,235,0.55)),
+        url('slika1.jpg') center/cover no-repeat;
+}
+
+.cta-content {max-width:700px;margin:auto;}
+
+.cta h2 {font-size:30px;margin-bottom:15px;}
+.cta p {font-size:18px;margin-bottom:25px;}
+
+.cta button {
+    background:#bfa58a;
+    color:white;
+    border:none;
+    padding:16px 32px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* USLUGE — NOVO */
+.services {
+    display:flex;
+    gap:25px;
+}
+
+.service-box {
+    flex:1;
+    background:#f3ede7;
+    padding:35px;
+    border-radius:16px;
+    text-decoration:none;
+    color:#2f2a27;
+    transition:0.3s;
+}
+
+.service-box:hover {
+    transform:translateY(-5px);
+}
+
+.service-box svg {
+    width:32px;
+    height:32px;
+    margin-bottom:15px;
+    stroke:#bfa58a;
+}
+
+.service-box h3 {
+    margin-bottom:10px;
+}
+
+.service-box p {
+    color:#6f6258;
+}
+
+/* responsive */
+@media(max-width:768px){
+    .services {
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="wrapper topbar">
+<div class="logo">
+<strong>Iva Gregov</strong><br>
+<span>mag. psych., psihoterapeut</span>
+</div>
+
+<div class="contact">
+<a href="tel:0915968632">
+<svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.9.6.6 0 1 .4 1 1V21c0 .6-.4-1-1-1C10.3 22 2 13.7 2 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.4.2 2.7.6 3.9.1.4 0 .8-.3 1.1l-2.2 2.8z"/></svg>
+091 596 8632
+</a>
+
+<a href="mailto:ivagregov@gmail.com">
+<svg viewBox="0 0 24 24"><path d="M2 4h20v16H2V4zm10 7L3 6v12h18V6l-9 5z"/></svg>
+ivagregov@gmail.com
+</a>
+</div>
+</div>
+
+<!-- NAV -->
+<div class="mobile-nav-wrap">
+
+<button class="hamburger" onclick="toggleMenu()">
+<span></span>
+<span></span>
+<span></span>
+</button>
+
+<nav class="navbar" id="mobileMenu">
+
+<a href="#about" onclick="closeMenu()">O meni</a>
+<a href="#services" onclick="closeMenu()">Usluge</a>
+<a href="#faq" onclick="closeMenu()">Česta pitanja</a>
+<a href="#articles" onclick="closeMenu()">Članci</a>
+<a href="#contact" onclick="closeMenu()">Kontakt</a>
+
+</nav>
+
+</div>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content">
+<h1>Centar Gregov</h1>
+<p>Psihoterapija Zagreb i online</p>
+<a href="#contact"><button>Naručite se</button></a>
+</div>
+</section>
+
+<!-- O MENI -->
+<section id="about" class="section about-wrapper">
+<h2>O meni</h2>
+
+<div class="about-box">
+<div class="about-text">
+
+<img src="iva.jpg">
+
+<p><strong>Ja sam Iva Gregov, magistra psihologije i diplomirani psihoterapeut iz Zagreba.</strong></p>
+
+<p>U svom psihoterapijskom radu pružam <strong>siguran, povjerljiv i podržavajući prostor</strong> u kojem možete istražiti svoje misli, emocije i odnose te bolje razumjeti sebe.</p>
+
+<p>Edukaciju iz psihoterapije završila sam pri Školi za kibernetiku i sistemsku terapiju, koja je članica 
+<a href="https://efta-familytherapy.eu" target="_blank">EFTA</a> i 
+<a href="https://www.europsyche.org" target="_blank">EAP</a>.</p>
+
+<p>U radu se najčešće susrećem s osobama koje se nose s <strong>anksioznošću, depresivnošću i stresom</strong>, kao i s izazovima u odnosima i životnim promjenama.</p>
+
+<p>Poseban dio mog rada odnosi se na mlade koji prolaze kroz osjetljiva razvojna razdoblja, uključujući <strong>tinejdžerske godine te rane i srednje dvadesete</strong>.</p>
+
+<p>Primarno radim individualnu psihoterapiju, a u skladu sa sistemskim pristupom radim i s parovima kada postoji potreba za razumijevanjem odnosa i komunikacije.</p>
+
+<p>Vjerujem da svaka osoba ima kapacitet za promjenu i razvoj te da psihoterapija može biti važan korak prema većem osjećaju stabilnosti, jasnoće i unutarnjeg mira.</p>
+
+<p>Psihoterapiju provodim <strong>uživo u Zagrebu i online</strong>.</p>
+
+<p>Uz psihoterapijski rad, aktivno pišem i sudjelujem u edukaciji o temama mentalnog zdravlja, emocija i odnosa.</p>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<div class="cta-content">
+<h2>Psihoterapija je prostor u kojem možete zastati i sagledati stvari drugačije.</h2>
+<p>Ako osjećate da je to nešto što vam treba, možete mi se javiti.</p>
+<a href="#contact"><button>Naručite se</button></a>
+</div>
+</section>
+
+<!-- USLUGE -->
+<section id="services" class="section">
+
+<div class="wrapper">
+<h2>Usluge</h2>
+</div>
+
+<div class="services-container">
+
+<div class="services-grid">
+
+<div class="service-box active" onclick="showService('ind', this)">
+<div class="icon circle"></div>
+<h3>Individualna psihoterapija</h3>
+<p>Anksioznost, depresivnost, stres</p>
+</div>
+
+<div class="service-box" onclick="showService('mladi', this)">
+<div class="icon line"></div>
+<h3>Rad s mladima</h3>
+<p>Razvoj, identitet, odnosi</p>
+</div>
+
+<div class="service-box" onclick="showService('par', this)">
+<div class="icon duo"></div>
+<h3>Partnerska terapija</h3>
+<p>Komunikacija, odnosi</p>
+</div>
+
+</div>
+
+<div class="service-detail">
+<p id="serviceText">
+Psihoterapijski rad usmjeren je na razumijevanje unutarnjih doživljaja i obrazaca ponašanja. Najčešće teme uključuju anksioznost, depresivnost, stres, životne prijelaze, gubitke i osjećaj preopterećenosti.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* CONTAINER */
+.services-container {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* GRID */
+.services-grid {
+    display:flex;
+    gap:25px;
+    margin-top:20px;
+}
+
+/* BOX */
+.service-box {
+    width:260px;
+    padding:28px;
+    border-radius:18px;
+    background:#f3ede7;
+    cursor:pointer;
+    transition:0.35s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+/* GLOW LAYER */
+.service-box::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(120deg, rgba(181,154,122,0.15), transparent);
+    opacity:0;
+    transition:0.4s;
+}
+
+/* HOVER */
+.service-box:hover {
+    transform:translateY(-6px) scale(1.02);
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+.service-box:hover::before {
+    opacity:1;
+}
+
+/* ACTIVE */
+.service-box.active {
+    background:#e8ddd2;
+    box-shadow:0 0 0 1px rgba(181,154,122,0.3),
+                0 12px 30px rgba(0,0,0,0.1);
+    transform:translateY(-3px);
+}
+
+/* ICONS */
+.icon {
+    width:30px;
+    height:30px;
+    margin-bottom:12px;
+    opacity:0.8;
+}
+
+/* circle */
+.icon.circle {
+    border:2px solid #b59a7a;
+    border-radius:50%;
+}
+
+/* line */
+.icon.line {
+    border-left:2px solid #b59a7a;
+    border-bottom:2px solid #b59a7a;
+    transform:rotate(-45deg);
+}
+
+/* duo */
+.icon.duo {
+    position:relative;
+}
+
+.icon.duo::before,
+.icon.duo::after {
+    content:"";
+    width:10px;
+    height:10px;
+    border:2px solid #b59a7a;
+    border-radius:50%;
+    position:absolute;
+}
+
+.icon.duo::before { left:0; }
+.icon.duo::after { right:0; }
+
+/* TITLE underline animacija */
+.service-box h3 {
+    position:relative;
+}
+
+.service-box h3::after {
+    content:"";
+    width:0%;
+    height:2px;
+    background:#b59a7a;
+    position:absolute;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+.service-box:hover h3::after {
+    width:40%;
+}
+
+/* DETAIL BOX */
+.service-detail {
+    margin-top:25px;
+    max-width:750px;
+    background:#f3ede7;
+    padding:25px;
+    border-radius:16px;
+    min-height:120px;
+}
+
+/* TEXT ANIMACIJA */
+#serviceText {
+    transition:all 0.35s ease;
+}
+
+.fade-out {
+    opacity:0;
+    transform:translateY(10px);
+}
+
+.fade-in {
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+
+<script>
+
+function showService(type, el){
+
+const text = document.getElementById("serviceText");
+
+// active state
+document.querySelectorAll(".service-box").forEach(b => b.classList.remove("active"));
+el.classList.add("active");
+
+// fade out
+text.classList.add("fade-out");
+
+setTimeout(() => {
+
+if(type === "ind"){
+text.innerText = "Psihoterapijski rad usmjeren je na razumijevanje unutarnjih doživljaja i obrazaca ponašanja. Najčešće teme uključuju anksioznost, depresivnost, stres, životne prijelaze, gubitke i osjećaj preopterećenosti.";
+}
+
+if(type === "mladi"){
+text.innerText = "Rad s mladima usmjeren je na razvoj identiteta, donošenje odluka i nošenje s promjenama. Česte teme uključuju krize srednjih dvadesetih, promjene studija ili posla i odnose.";
+}
+
+if(type === "par"){
+text.innerText = "Partnerska terapija usmjerena je na razumijevanje odnosa i komunikacije između partnera. Fokus je na prepoznavanju obrazaca i jačanju međusobnog razumijevanja.";
+}
+
+// fade in
+text.classList.remove("fade-out");
+text.classList.add("fade-in");
+
+setTimeout(()=>{
+text.classList.remove("fade-in");
+},200);
+
+},200);
+
+}
+
+</script><!-- FAQ -->
+<section id="faq" class="section">
+
+<div class="wrapper">
+<h2>Česta pitanja</h2>
+</div>
+
+<div class="faq-container">
+
+<div class="faq-box">
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Kako znam treba li mi psihoterapija
+</div>
+<div class="faq-answer">
+Psihoterapija može biti korisna ako osjećate anksioznost, stres, nezadovoljstvo ili ponavljajuće poteškoće u odnosima. Nije potrebno imati jasno definiran problem, dovoljno je da imate osjećaj da želite nešto promijeniti ili bolje razumjeti sebe.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Moram li znati što me muči prije dolaska na psihoterapiju
+</div>
+<div class="faq-answer">
+Ne morate. Dovoljno je da osjećate da vam nešto nije u redu ili da želite razgovarati. Tijekom susreta zajedno ćemo razjasniti što vam je važno i u kojem smjeru želite ići.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Što ako mi je neugodno govoriti na psihoterapiji
+</div>
+<div class="faq-answer">
+To je česta situacija, osobito na početku. Tempo rada prilagođava se vama i onome što vam je u tom trenutku moguće podijeliti. Ne postoji pritisak da govorite više nego što želite.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Koliko dugo traje psihoterapija
+</div>
+<div class="faq-answer">
+Trajanje psihoterapije ovisi o vašim potrebama i ciljevima. Neki dolaze kraće vrijeme, dok se drugi odlučuju na dublji i dugotrajniji rad.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Koliko traje jedan susret psihoterapije
+</div>
+<div class="faq-answer">
+Jedan susret traje 60 minuta i odvija se u unaprijed dogovorenom terminu.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Koliko često se ide na psihoterapiju
+</div>
+<div class="faq-answer">
+Susreti se najčešće održavaju jednom tjedno, no dinamika se može prilagoditi ovisno o vašim potrebama.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Radite li online psihoterapiju
+</div>
+<div class="faq-answer">
+Da, psihoterapiju provodim uživo u Zagrebu i online putem video poziva.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Kako izgleda prvi susret kod psihoterapeuta
+</div>
+<div class="faq-answer">
+Prvi susret služi upoznavanju i razumijevanju vaših razloga dolaska. To je prostor u kojem možete postaviti pitanja i vidjeti odgovara li vam način rada.
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" onclick="toggleFaq(this)">
+Je li psihoterapija povjerljiva
+</div>
+<div class="faq-answer">
+Da, psihoterapijski rad temelji se na povjerljivosti i sve što se iznosi ostaje između vas i terapeuta, osim u iznimnim situacijama propisanim zakonom.
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* CENTAR (isti kao O MENI) */
+.faq-container {
+    display:flex;
+    justify-content:center;
+    width:100%;
+}
+
+/* BOX */
+.faq-box {
+    width:850px;
+    padding:40px;
+    border-radius:16px;
+
+background:
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0.2) 25%, rgba(255,255,255,0) 50%),
+    linear-gradient(rgba(255,255,255,0.35), rgba(255,255,255,0.35)),
+    url('slika2.jpg') center/cover no-repeat;
+/* ITEM */
+.faq-item {
+    border-bottom:1px solid rgba(0,0,0,0.08);
+    padding:16px 0;
+}
+
+.faq-item:last-child {
+    border-bottom:none;
+}
+
+/* QUESTION + UX */
+.faq-question {
+    cursor:pointer;
+    font-weight:500;
+    position:relative;
+    padding-right:25px;
+}
+
+.faq-question::after {
+    content:"+";
+    position:absolute;
+    right:0;
+    transition:0.3s;
+}
+
+.faq-item.active .faq-question::after {
+    content:"−";
+}
+
+/* ANSWER */
+.faq-answer {
+    max-height:0;
+    overflow:hidden;
+    opacity:0;
+    transform:translateY(-5px);
+    transition:all 0.3s ease;
+    margin-top:8px;
+    color:#5f544c;
+}
+
+.faq-item.active .faq-answer {
+    max-height:200px;
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+
+<script>
+function toggleFaq(el){
+    el.parentElement.classList.toggle("active");
+}
+</script>
+
+<!-- ČLANCI -->
+<section id="articles" class="section">
+
+<div class="wrapper">
+<h2>Članci</h2>
+</div>
+
+<div class="articles-container">
+
+<div class="articles-list">
+
+<a href="https://www.adiva.hr/lifestyle/psiha-i-emocije/strah-sto-jest-a-sto-nije-i-kako-ga-mozemo-bolje-razumjeti/" target="_blank" rel="noopener noreferrer" class="article-item">
+<div class="article-text">
+<h3>Strah, anksioznost i razlika između njih</h3>
+<span>Pročitaj na Adiva ↗</span>
+</div>
+<div class="arrow">→</div>
+</a>
+
+<a href="https://www.adiva.hr/lifestyle/psiha-i-emocije/cesta-pojava-sto-su-napadi-panike-i-kako-se-nositi-s-njima/" target="_blank" rel="noopener noreferrer" class="article-item">
+<div class="article-text">
+<h3>Panični napadaji – razumijevanje i prvi koraci</h3>
+<span>Pročitaj na Adiva ↗</span>
+</div>
+<div class="arrow">→</div>
+</a>
+
+<a href="https://www.adiva.hr/lifestyle/psiha-i-emocije/prihvatiti-sebe-u-dobru-i-zlu-samoprihvacanjem-do-zadovoljstva/" target="_blank" rel="noopener noreferrer" class="article-item">
+<div class="article-text">
+<h3>Samoprihvaćanje i rad na unutarnjem kritičaru</h3>
+<span>Pročitaj na Adiva ↗</span>
+</div>
+<div class="arrow">→</div>
+</a>
+
+<a href="https://www.adiva.hr/lifestyle/psiha-i-emocije/psiholoska-fleksibilnost-mozemo-li-povecati-svoju-prilagodljivost/" target="_blank" rel="noopener noreferrer" class="article-item">
+<div class="article-text">
+<h3>Psihološka fleksibilnost i nošenje s promjenama</h3>
+<span>Pročitaj na Adiva ↗</span>
+</div>
+<div class="arrow">→</div>
+</a>
+
+<a href="https://www.adiva.hr/lifestyle/psiha-i-emocije/5-psiholoskih-blagodati-samoce-samoca-nije-isto-sto-i-usamljenost/" target="_blank" rel="noopener noreferrer" class="article-item">
+<div class="article-text">
+<h3>Samoća i usamljenost – što je razlika</h3>
+<span>Pročitaj na Adiva ↗</span>
+</div>
+<div class="arrow">→</div>
+</a>
+
+<a href="https://www.adiva.hr/lifestyle/psiha-i-emocije/visak-ljubaznosti-nije-dobro-pretjerano-udovoljavati-drugima/" target="_blank" rel="noopener noreferrer" class="article-item">
+<div class="article-text">
+<h3>Postavljanje granica i pretjerano udovoljavanje drugima</h3>
+<span>Pročitaj na Adiva ↗</span>
+</div>
+<div class="arrow">→</div>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* KONTEJNER */
+.articles-container {
+    display:flex;
+    justify-content:center;
+}
+
+/* LISTA */
+.articles-list {
+    width:800px;
+}
+
+/* ITEM */
+.article-item {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 0;
+    border-bottom:1px solid #e5d7c9;
+    text-decoration:none;
+    color:#2f2a27;
+    transition:0.3s ease;
+}
+
+/* TEKST */
+.article-text h3 {
+    font-weight:400;
+    margin-bottom:5px;
+    line-height:1.4;
+}
+
+.article-text span {
+    font-size:13px;
+    letter-spacing:1px;
+    color:#b59a7a;
+}
+
+/* STRELICA */
+.arrow {
+    opacity:0;
+    transform:translateX(-10px);
+    transition:0.3s ease;
+    font-size:20px;
+}
+
+/* HOVER */
+.article-item:hover {
+    transform:translateX(6px);
+}
+
+.article-item:hover .arrow {
+    opacity:1;
+    transform:translateX(0);
+}
+
+.article-item:hover h3 {
+    color:#b59a7a;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .articles-list {
+        width:100%;
+    }
+}
+
+</style>
+</section>
+
+<!-- CTA -->
+<section class="cta-final">
+
+<div class="cta-inner">
+<a href="#contact" class="cta-btn">
+Pošaljite upit
+</a>
+</div>
+
+</section>
+
+<style>
+
+/* BLOK */
+.cta-final {
+    padding:140px 20px;
+    text-align:center;
+
+    background:url('cta-tirkiz.jpg') center/cover no-repeat;
+}
+
+/* INNER */
+.cta-inner {
+    display:flex;
+    justify-content:center;
+}
+
+/* BUTTON */
+.cta-btn {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-width:260px;
+    padding:26px 60px;
+
+    background:#bfa58a;
+    color:white;
+    text-decoration:none;
+
+    border-radius:16px;
+    font-size:20px;
+    letter-spacing:0.5px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+
+    transition:0.3s ease;
+
+    animation:glowPulse 2.8s infinite;
+}
+
+/* HOVER */
+.cta-btn:hover {
+    transform:translateY(-4px) scale(1.03);
+    box-shadow:0 25px 60px rgba(0,0,0,0.2);
+}
+
+/* ANIMACIJA */
+@keyframes glowPulse {
+    0% { box-shadow:0 0 0 0 rgba(191,165,138,0.5); }
+    70% { box-shadow:0 0 0 25px rgba(191,165,138,0); }
+    100% { box-shadow:0 0 0 0 rgba(191,165,138,0); }
+}
+
+</style>
+
+<!-- KONTAKT -->
+<section id="contact" class="contact-section">
+
+<div class="wrapper">
+<h2>Kontakt</h2>
+</div>
+
+<div class="contact-container">
+
+<div class="contact-box">
+
+<!-- LIJEVO -->
+<div class="contact-info">
+
+<div class="contact-brand">
+<h3>Centar Gregov</h3>
+
+<p>
+Psihoterapija uživo u Zagrebu i online.
+</p>
+</div>
+
+<div class="contact-details">
+
+<div class="contact-item">
+<span>Adresa</span>
+<p>Nehajska 46, 10000 Zagreb</p>
+</div>
+
+<div class="contact-item">
+<span>E-mail</span>
+<a href="mailto:ivagregov@gmail.com">
+ivagregov@gmail.com
+</a>
+</div>
+
+<div class="contact-item">
+<span>Telefon</span>
+<a href="tel:0915968632">
+091 596 8632
+</a>
+</div>
+
+</div>
+
+<a href="mailto:ivagregov@gmail.com" class="contact-btn">
+Pošaljite upit
+</a>
+
+</div>
+
+<!-- DESNO / MAPA -->
+<div class="contact-map">
+
+<iframe
+src="https://www.google.com/maps?q=Nehajska+46+Zagreb&output=embed"
+width="100%"
+height="100%"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* SEKCIJA */
+.contact-section {
+    padding:140px 20px;
+    background:#f6f1eb;
+}
+
+/* KONTEJNER */
+.contact-container {
+    display:flex;
+    justify-content:center;
+}
+
+/* BOX */
+.contact-box {
+    width:100%;
+    max-width:1100px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    overflow:hidden;
+    border-radius:22px;
+
+    background:#f3ede7;
+
+    box-shadow:0 20px 50px rgba(0,0,0,0.06);
+}
+
+/* INFO */
+.contact-info {
+    padding:60px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+/* NASLOV */
+.contact-brand h3 {
+    font-size:34px;
+    margin-bottom:14px;
+}
+
+/* OPIS */
+.contact-brand p {
+    line-height:1.8;
+    margin-bottom:50px;
+    max-width:420px;
+}
+
+/* DETAILS */
+.contact-details {
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+}
+
+/* ITEM */
+.contact-item span {
+    display:block;
+
+    font-size:13px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+
+    color:#bfa58a;
+
+    margin-bottom:8px;
+}
+
+.contact-item a,
+.contact-item p {
+    color:#2f2a27;
+    text-decoration:none;
+
+    transition:0.3s ease;
+}
+
+.contact-item a:hover {
+    color:#bfa58a;
+}
+
+/* BUTTON */
+.contact-btn {
+    margin-top:50px;
+
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    width:fit-content;
+
+    padding:18px 42px;
+
+    background:#bfa58a;
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:14px;
+
+    transition:0.3s ease;
+}
+
+/* HOVER */
+.contact-btn:hover {
+    transform:translateY(-2px);
+
+    box-shadow:0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* MAPA */
+.contact-map {
+    min-height:560px;
+}
+
+.contact-map iframe {
+    filter:saturate(0.9) contrast(1.02);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+.contact-box {
+    grid-template-columns:1fr;
+}
+
+.contact-map {
+    min-height:350px;
+}
+
+}
+/* =========================
+MOBILE FIX
+========================= */
+
+html,
+body{
+overflow-x:hidden;
+width:100%;
+}
+
+*{
+box-sizing:border-box;
+}
+
+/* HAMBURGER */
+
+.mobile-nav-wrap{
+position:relative;
+}
+
+.hamburger{
+display:none;
+
+position:absolute;
+right:20px;
+top:-58px;
+
+z-index:1002;
+
+width:46px;
+height:46px;
+
+border:none;
+background:none;
+cursor:pointer;
+}
+
+.hamburger span{
+display:block;
+
+width:26px;
+height:2px;
+
+margin:6px auto;
+
+background:#8a6f5c;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.wrapper{
+max-width:100%;
+padding:0 20px;
+}
+
+/* HEADER */
+
+.topbar{
+flex-direction:column;
+align-items:flex-start;
+gap:12px;
+padding:20px 0;
+}
+
+.contact{
+display:flex;
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+.contact a{
+margin-left:0;
+}
+
+/* HAMBURGER */
+
+.hamburger{
+display:block;
+}
+
+/* NAV */
+
+.navbar{
+position:fixed;
+inset:0;
+
+background:#f6f1eb;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+gap:28px;
+
+transform:translateY(-100%);
+transition:0.4s ease;
+
+z-index:1000;
+}
+
+.navbar.open{
+transform:translateY(0);
+}
+
+.navbar a{
+font-size:28px;
+font-family:'Playfair Display',serif;
+}
+
+/* HERO */
+
+.hero{
+height:72vh;
+min-height:520px;
+padding:40px 20px;
+}
+
+.hero-content{
+max-width:100%;
+}
+
+.hero h1{
+font-size:16vw;
+line-height:0.95;
+}
+
+.hero p{
+font-size:20px;
+padding:0 10px;
+}
+
+.hero button{
+width:100%;
+max-width:280px;
+}
+
+/* ABOUT */
+
+.about-box{
+padding:24px;
+overflow:hidden;
+}
+
+.about-box img{
+float:none;
+width:100%;
+margin:0 0 24px 0;
+}
+
+/* SERVICES */
+
+.services-grid{
+flex-direction:column;
+width:100%;
+gap:18px;
+}
+
+.service-box{
+width:100%;
+max-width:100%;
+}
+
+.service-detail{
+width:100%;
+max-width:100%;
+}
+
+/* FAQ */
+
+.faq-box{
+width:100%;
+padding:24px;
+}
+
+/* ARTICLES */
+
+.articles-list{
+width:100%;
+}
+
+.article-item{
+gap:18px;
+}
+
+.arrow{
+display:none;
+}
+
+.article-text h3{
+font-size:20px;
+line-height:1.5;
+}
+
+/* CTA */
+
+.cta{
+padding:90px 20px;
+}
+
+.cta-final{
+padding:90px 20px;
+}
+
+.cta-btn{
+width:100%;
+max-width:100%;
+}
+
+/* CONTACT */
+
+.contact-section{
+padding:90px 20px;
+}
+
+.contact-box{
+grid-template-columns:1fr;
+}
+
+.contact-info{
+padding:30px 24px;
+}
+
+.contact-brand h3{
+font-size:42px;
+}
+
+.contact-map{
+min-height:320px;
+}
+
+}
+</style>
+
+<script>
+
+function toggleMenu(){
+document.getElementById("mobileMenu").classList.toggle("open");
+}
+
+function closeMenu(){
+document.getElementById("mobileMenu").classList.remove("open");
+}
+
+</script>
+
+</body>
+</html>
